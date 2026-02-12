@@ -1,0 +1,61 @@
+html, body {
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  background: black;
+  overflow: hidden;
+}
+
+#root {
+  position: relative;
+  width: 100%;
+  height: 100%;
+}
+
+#bg {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transform: scale(1.02);
+}
+
+#fade {
+  position: absolute;
+  inset: 0;
+  background: black;
+  opacity: 0;
+  transition: opacity 280ms ease;
+  pointer-events: none;
+}
+
+#hud {
+  position: absolute;
+  left: 24px;
+  right: 24px;
+  bottom: 18px;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  color: rgba(255,255,255,0.8);
+  text-shadow: 0 2px 10px rgba(0,0,0,0.7);
+}
+
+#prompt {
+  font-size: 18px;
+  opacity: 0.65;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+#meta {
+  font-size: 14px;
+  opacity: 0.45;
+  margin-top: 6px;
+}
+
+#status {
+  font-size: 13px;
+  opacity: 0.7;
+  margin-top: 4px;
+}

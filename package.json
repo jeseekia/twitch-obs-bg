@@ -1,0 +1,22 @@
+{
+  "name": "twitch-obs-bg",
+  "private": true,
+  "type": "module",
+  "version": "1.0.0",
+  "description": "OBS browser-source background that changes on Twitch reward redemption or broadcaster-only chat command.",
+  "scripts": {
+    "start": "node src/index.js",
+    "lookup": "node scripts/lookup.js"
+  },
+  "dependencies": {
+    "@google/genai": "^1.10.0",
+    "@twurple/api": "^7.4.0",
+    "@twurple/auth": "^7.4.0",
+    "@twurple/chat": "^7.4.0",
+    "@twurple/eventsub-ws": "^7.4.0",
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2",
+    "openai": "^4.57.0",
+    "socket.io": "^4.7.5"
+  }
+}
